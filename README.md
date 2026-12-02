@@ -12,4 +12,4 @@ To verify an artifact:
 gh attestation verify <artifact-file> --repo SonarSource/sonar-dummy-python-oss
 ```
 
-This repository is used to smoke-test Fabrik.
+This repository is used for Fabrik smoke tests.
